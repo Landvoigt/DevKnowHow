@@ -42,10 +42,6 @@ export class RestService {
     }
   }
 
-  getRoutinesByCategory(catId: number): Observable<Routine[]> {
-    return this.http.get<Routine[]>(`${this.apiBaseUrl}category/${catId}/`);
-  }
-
   createCommand(request: CommandRequest): Observable<any> {
     return this.http.post<any>(`${this.apiBaseUrl}command/`, request);
   }
